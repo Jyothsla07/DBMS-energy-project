@@ -8,7 +8,7 @@ This project loads three years of 5-minute electricity demand, solar, wind, and 
 
 ## Research Question
 
-> How can a relational database be used to efficiently store, query, and analyze high-frequency renewable energy data?
+> How can a relational database be used to efficiently store, query, and analyze high-frequency renewable energy data and predict demand ahead?
 
 ---
 
